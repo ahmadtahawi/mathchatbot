@@ -1,10 +1,10 @@
 # Math Chatbot
 
-A very small terminal chatbot that can do **plus**, **minus** and **multiply** with two numbers.
+A very small terminal chatbot that can do **plus** (`+`), **minus** (`-`) and **multiply** (`*`) with two whole numbers.
 
 ## Requirements
 
-Python 3.6 or newer. No extra packages.
+Python 3. No extra packages.
 
 ## Run
 
@@ -12,17 +12,15 @@ Python 3.6 or newer. No extra packages.
 python chatbot.py
 ```
 
-On macOS or Linux you may need `python3` instead of `python`.
-
 ## Example
 
 ```
-You: 5 + 3
-Bot: The answer is 8
-You: what is 10 minus 4?
-Bot: The answer is 6
-You: 6 times 7
-Bot: The answer is 42
+You: 5+3
+Bot: 8
+You: 10 - 4
+Bot: 6
+You: 6*7
+Bot: 42
 You: exit
 Bot: Bye!
 ```
