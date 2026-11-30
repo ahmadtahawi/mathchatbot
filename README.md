@@ -15,6 +15,6 @@ $env:HELPAG_LLM_KEY = "your-key-here"
 python chatbot.py
 ```
 
-Then try `what is five plus three?` followed by `now multiply that by 2`. Type `exit` to quit.
+Then try `what is five plus three?` followed by `now multiply that by 2`. Type `quiz` to play, `history` to see past calculations, `help` for the menu and `exit` to quit.
 
 Never save your real key in this repository.
